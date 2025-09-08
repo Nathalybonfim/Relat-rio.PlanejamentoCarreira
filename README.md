@@ -13,7 +13,7 @@ Analisar vagas da área de TI (nível Júnior), identificando:
 Além disso, o relatório conecta a pesquisa ao meu **plano de carreira**, definindo competências a serem desenvolvidas nos próximos 6 meses.  
 
 ## 📌 Conteúdo
-- **Relatório completo (PDF):** [Clique aqui para acessar](./relatorio.pdf)  
+- **Relatório completo (PDF):** [https://github.com/Nathalybonfim/Relat-rio.PlanejamentoCarreira/blob/main/Relatorio-ExpPraticaII.pdf]  
 - **Gráficos incluídos no relatório:**  
   - Hard Skills mais requisitadas  
   - Soft Skills mais requisitadas  
