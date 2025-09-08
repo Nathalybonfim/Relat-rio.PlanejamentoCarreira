@@ -29,4 +29,10 @@ Além disso, o relatório conecta a pesquisa ao meu **plano de carreira**, defin
 1. Aprimorar práticas de **Segurança em Desenvolvimento Web** (OWASP, APIs seguras).  
 2. Aprofundar em **Banco de Dados com foco em segurança**.  
 3. Desenvolver habilidades em **Front-End moderno com Angular**.  
-4. Melhorar
+4. Melhorar **comunicação e colaboração** em equipes ágeis.  
+
+## 👩‍💻 Autora  
+**Nathaly Cristina de Souza Bonfim**  
+RGM: 45460329  
+
+📍 Área de interesse: **Desenvolvimento Web e Segurança de Dados**
